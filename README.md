@@ -35,4 +35,4 @@ Plain HTML5, CSS3 and JavaScript. No frameworks. Run locally by opening `index.h
 - Lorenz Ormichigos – Developer
 
 ## Live Link
-Add your GitHub Pages link here once deployed: `https://<username>.github.io/<repo>/`
+Add your GitHub Pages link here once deployed https://bidamm.github.io/final-project-toribio/
